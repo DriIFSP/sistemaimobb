@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "tipo": "casas",
+        "foto": "/images/casa1.webp",
+        "titulo": "Casa no Condomínio Terracota",
+        "descricao": "Casa ampla com design moderno e área de lazer.",
+        "detalhes": "4 quartos, 3 banheiros, 2 vagas de garagem"
+    },
+    {
+        "id": 2,
+        "tipo": "casas",
+        "foto": "/images/casa2.webp",
+        "titulo": "Casa no Condomínio Villa Rica",
+        "descricao": "Localizado no coração da cidade.",
+        "detalhes": "2 quartos, 1 suíte, portaria 24h"
+    },
+    {
+        "id": 3,
+        "tipo": "casas",
+        "foto": "/images/casa3.webp",
+        "titulo": "Casa no Condomínio Brescia",
+        "descricao": "Espaço ideal para eventos e descanso.",
+        "detalhes": "3 suítes, piscina, área gourmet"
+    },
+    {
+        "id": 4,
+        "tipo": "casas",
+        "foto": "/images/casa4.webp",
+        "titulo": "Casa no Condomínio Amstalden",
+        "descricao": "Casa com vista panorâmica do lago central.",
+        "detalhes": "4 quartos, jacuzzi, terreno amplo"
+    },
+    {
+        "id": 5,
+        "tipo": "casas",
+        "foto": "/images/casa5.webp",
+        "titulo": "Casa no Condomíno Helvétia Park",
+        "descricao": "Ideal para quem busca sofisticação.",
+        "detalhes": "2 quartos, lareira, spa, piscina, adega"
+    },
+    {
+        "id": 6,
+        "tipo": "terrenos",
+        "foto": "/images/terreno1.webp",
+        "titulo": "Terreno no Condomínio Terracota",
+        "descricao": "Lote plano em excelente localização interna.",
+        "detalhes": "300m² | Próximo à área de lazer | Documentação ok"
+    },
+    {
+        "id": 7,
+        "tipo": "terrenos",
+        "foto": "/images/terreno2.webp",
+        "titulo": "Terreno no Condomínio Villa Rica",
+        "descricao": "Vista aberta e ótima posição solar.",
+        "detalhes": "360m² | Leve aclive | Rua tranquila"
+    },
+    {
+        "id": 8,
+        "tipo": "terrenos",
+        "foto": "/images/terreno3.webp",
+        "titulo": "Terreno no Condomínio Brescia",
+        "descricao": "Ideal para projeto moderno ou casa térrea.",
+        "detalhes": "420m² | Esquina | Próximo ao clube"
+    },
+    {
+        "id": 9,
+        "tipo": "terrenos",
+        "foto": "/images/terreno4.webp",
+        "titulo": "Terreno no Condomínio Amstalden",
+        "descricao": "Localização privilegiada com vista permanente.",
+        "detalhes": "500m² | Fundo para área verde | Topografia plana"
+    },
+    {
+        "id": 10,
+        "tipo": "terrenos",
+        "foto": "/images/terreno5.webp",
+        "titulo": "Terreno no Condomínio Helvétia Park",
+        "descricao": "Lote amplo para construção de alto padrão.",
+        "detalhes": "600m² | Alto padrão | Pronto para construir"
+    },
+    {
+        "id": 11,
+        "tipo": "chacaras",
+        "foto": "/images/chacara1.webp",
+        "titulo": "Chácara no Condomínio Recanto das Palmeiras",
+        "descricao": "Ambiente tranquilo com muito verde e privacidade.",
+        "detalhes": "1.200m² | Casa térrea | Pomar formado | Espaço gourmet"
+    },
+    {
+        "id": 12,
+        "tipo": "chacaras",
+        "foto": "/images/chacara2.webp",
+        "titulo": "Chácara no Condomínio Vale do Sol",
+        "descricao": "Ideal para lazer em família e finais de semana.",
+        "detalhes": "1.000m² | Piscina | Campo gramado | Varanda ampla"
+    },
+    {
+        "id": 13,
+        "tipo": "chacaras",
+        "foto": "/images/chacara3.webp",
+        "titulo": "Chácara no Condomínio Estância Verde Vida",
+        "descricao": "Contato direto com a natureza e vista para área preservada.",
+        "detalhes": "1.500m² | Lago ornamental | Árvores frutíferas | Casa avarandada"
+    },
+    {
+        "id": 14,
+        "tipo": "chacaras",
+        "foto": "/images/chacara4.webp",
+        "titulo": "Chácara no Condomínio Bosque das Águas",
+        "descricao": "Espaço amplo para moradia ou descanso com conforto.",
+        "detalhes": "2.000m² | 3 suítes | Área gourmet | Piscina aquecida | Poço artesiano"
+    },
+    {
+        "id": 15,
+        "tipo": "chacaras",
+        "foto": "/images/chacara5.webp",
+        "titulo": "Chácara no Condomínio Portal do Campo",
+        "descricao": "Perfeita para quem busca sossego e qualidade de vida.",
+        "detalhes": "1.300m² | Casa moderna | Deck de madeira | Fogo de chão | Horta"
+    }
+]

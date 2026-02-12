@@ -1,0 +1,51 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    text-align: center;
+}
+
+/* seu header do home */
+header {
+    background-color: var(--brand);
+    color: var(--surface);
+    padding: 22px 16px;
+    border-bottom: 4px solid var(--accent);
+    border-radius: 14px;
+}
+
+header h1,
+header p {
+    color: var(--surface);
+}
+
+/* botões de categoria */
+.botoes {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 14px 0 22px;
+}
+
+/* estilo “outline luxo” só para os botões da área .botoes */
+.botoes button {
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+    border: none;
+    font-weight: 700;
+    transform: none;
+}
+
+.botoes button:hover {
+    background-color: var(--btn-primary-hover);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+/* footer do home */
+footer {
+    margin-top: 28px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+}

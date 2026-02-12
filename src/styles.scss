@@ -1,1 +1,149 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    /* =========================
+     BASE / FUNDO
+     ========================= */
+    --bg: #f6f3ed;
+    /* fundo geral elegante */
+    --surface: #ffffff;
+    /* cards */
+    --surface-2: #fbf8f2;
+    /* fundo suave para imagens */
+
+    /* =========================
+     TEXTO
+     ========================= */
+    --text: #1f2933;
+    /* texto principal */
+    --text-muted: #5c6b73;
+    /* texto secundário */
+    --text-light: #ffffff;
+
+    /* =========================
+     IDENTIDADE (LUXO)
+     ========================= */
+    --brand: #0f3d3e;
+    /* verde petróleo (marca) */
+    --brand-strong: #0b2f30;
+    --accent: #c6a15b;
+    /* dourado luxo */
+    --accent-strong: #b58f49;
+
+    /* =========================
+     BORDAS / SOMBRAS
+     ========================= */
+    --border: rgba(31, 41, 51, 0.10);
+    --border-strong: rgba(31, 41, 51, 0.16);
+
+    --shadow: rgba(15, 61, 62, 0.12);
+    --shadow-hover: rgba(15, 61, 62, 0.20);
+
+    /* =========================
+     BOTÃO PADRÃO (cards/filhos)
+     ========================= */
+    --btn-bg: #e7e2d7;
+    /* cinza-bege sofisticado */
+    --btn-text: #1f2933;
+    --btn-hover-bg: #d9d3c6;
+    --btn-hover-text: #0b0f12;
+
+    /* =========================
+     BOTÃO DESTAQUE (HOME/pai)
+     ========================= */
+    --btn-primary-bg: var(--accent);
+    --btn-primary-text: #1f2933;
+    --btn-primary-hover: var(--accent-strong);
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+h1,
+h2,
+h3 {
+    margin: 0;
+    color: var(--brand);
+    letter-spacing: 0.4px;
+}
+
+p {
+    margin: 8px 0;
+    color: var(--text-muted);
+}
+
+/* Grid dos cards (filhos) */
+.cartao {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+}
+
+/* Card (filhos) */
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 34px var(--shadow-hover);
+    border-color: var(--border-strong);
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background-color: var(--surface-2);
+    display: block;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 14px 18px 6px 18px;
+    color: var(--brand);
+    font-weight: 700;
+}
+
+.card p {
+    margin: 0 18px 12px 18px;
+    color: var(--text-muted);
+}
+
+/* Botão padrão (serve para o botão do card “Mais detalhes”) */
+button {
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    border: 1px solid var(--border);
+    padding: 12px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    transition: background-color 0.2s ease, color 0.2s ease,
+        transform 0.15s ease, border-color 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--btn-hover-bg);
+    color: var(--btn-hover-text);
+    border-color: rgba(198, 161, 91, 0.55);
+    transform: translateY(-2px);
+}
+
+/* Botão dentro do card */
+.card button {
+    width: calc(100% - 36px);
+    margin: 0 18px 18px 18px;
+}

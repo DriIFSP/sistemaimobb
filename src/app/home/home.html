@@ -1,0 +1,30 @@
+<div class="container">
+    <header>
+        <h1>IMOBILIÁRIA ESPECIALIZADA EM CONDOMÍNIOS</h1>
+        <p>Encontro o imóvel dos seus sonhos...</p>
+    </header>
+
+    <h2>Imóveis</h2>
+    <div class="botoes">
+        <button (click)="trocar('casas')">Casas</button>
+        <button (click)="trocar('terrenos')">Terrenos</button>
+        <button (click)="trocar('chacaras')">Chácaras</button>
+    </div>
+
+    @if (categoria() === 'casas') {
+    <app-casas [lista]="casas()"></app-casas>
+    }
+
+    @if (categoria() === 'terrenos') {
+    <app-terrenos [lista]="terrenos()"></app-terrenos>
+    }
+
+    @if (categoria() === 'chacaras') {
+    <app-chacaras [lista]="chacaras()"></app-chacaras>
+    }
+
+
+    <footer>
+        <p>2026 Imobb Indaiatuba - Todos os direitos reservados</p>
+    </footer>
+</div>

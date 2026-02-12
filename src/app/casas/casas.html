@@ -1,0 +1,14 @@
+<h2>CASAS EM DESTAQUE</h2>
+<p>Total casas: {{ lista.length }}</p>
+<div class="cartao">
+    @for (item of lista; track item.id) {
+    <div class="card">
+        <h3>{{ item.titulo }}</h3>
+        <img [src]="item.foto">
+        <button (click)="maisDetalhes(item)">
+            Mais detalhes
+        </button>
+
+    </div>
+    }
+</div>
